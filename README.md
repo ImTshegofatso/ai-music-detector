@@ -1,4 +1,4 @@
-# 🎵 AI Music Detector
+#  AI Music Detector
 
 An advanced web application that analyzes audio files to determine whether a song was created by **AI** or by a **human composer**.
 
@@ -6,35 +6,35 @@ Powered by spectral analysis simulation, timing consistency checks, metadata sco
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🎧 Drag‑and‑drop audio upload
-- ⚡ Real‑time analysis animation
-- 🔍 Spectral, harmonic, and metadata scoring
-- 🤖 AI vs Human classification with confidence %
-- 🎨 Beautiful gradient UI (TailwindCSS + React)
-- 📊 Detailed breakdown of 5 audio metrics
+-  Drag‑and‑drop audio upload
+-  Real‑time analysis animation
+-  Spectral, harmonic, and metadata scoring
+-  AI vs Human classification with confidence %
+-  Beautiful gradient UI (TailwindCSS + React)
+-  Detailed breakdown of 5 audio metrics
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
-### 🔹 Upload Screen
+###  Upload Screen
 
 !Upload
 
-### 🔹 Analyzing State
+### Analyzing State
 
 ![Analyzing](public/screenshot-anesult  
 !AI Result
 
-### 🔹 Human Created Result
+### Human Created Result
 
 ![uman Result
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology             | Purpose                |
 | ---------------------- | ---------------------- |
@@ -45,7 +45,7 @@ Powered by spectral analysis simulation, timing consistency checks, metadata sco
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 git clone https://github.com/ImTshegofatso/ai-music-detector.git
